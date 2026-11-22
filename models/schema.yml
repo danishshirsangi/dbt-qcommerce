@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: qcommerce
+    database: danish-learning-512207	
+    schema: qcommerce
+    tables:
+      - name: blinkit_orders
+          
