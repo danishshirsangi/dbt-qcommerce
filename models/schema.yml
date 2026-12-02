@@ -6,4 +6,5 @@ sources:
     schema: qcommerce
     tables:
       - name: blinkit_orders
+      - name: blinkit_customers
           

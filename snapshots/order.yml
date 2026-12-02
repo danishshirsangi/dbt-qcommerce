@@ -1,0 +1,10 @@
+snapshots:
+  - name: name_snapshot_check
+    relation: source('qcommerce','blinkit_customers')
+    config:
+      schema: qcommerce
+      database: danish-learning-512207	
+      unique_key: customer_id
+      strategy: check
+      check_cols:
+        - customer_name
